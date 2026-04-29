@@ -1,0 +1,32 @@
+export interface Place {
+  id: string;
+  slug?: string;
+  name: string;
+  category: string;
+  latitude: number;
+  longitude: number;
+  address?: string | null;
+  phone?: string | null;
+  website?: string | null;
+  description_vi?: string | null;
+  tips?: string | null;
+  rating: number;
+  review_count: number;
+  price_range?: string | null;
+  avg_price?: number | null;
+  time_slots?: string[];
+  vibe_tags?: string[];
+  audience_tags?: string[];
+  age_range?: string | null;
+  thumbnail?: string | null;
+  curated_images?: string[];
+  images?: Array<{ image: string; title?: string }>;
+  opening_hours?: Record<string, string[]> | null;
+  distance_from_center?: number | null;
+  distance_km?: number | null;
+  trending_score?: number;
+  view_count?: number;
+  save_count?: number;
+  match_score?: number;
+  status?: string;
+}

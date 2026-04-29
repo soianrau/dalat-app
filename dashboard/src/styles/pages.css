@@ -1,0 +1,95 @@
+/* ─── Page layout ─────────────────────────────────────────────────────── */
+.dlt-page {
+  padding: var(--space-6);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  animation: fadeIn 0.2s ease;
+}
+
+.dlt-page-header {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+}
+
+.dlt-page-title {
+  margin: 0;
+  font-size: var(--text-2xl);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.dlt-page-subtitle {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+  margin: 0;
+}
+
+.dlt-muted {
+  color: var(--text-secondary);
+  font-size: var(--text-sm);
+}
+
+/* ─── Table ───────────────────────────────────────────────────────────── */
+.dlt-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dlt-table th {
+  border-bottom: 1px solid var(--border-default);
+  padding: 10px 12px;
+  font-size: var(--text-xs);
+  font-weight: 500;
+  text-align: left;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+
+.dlt-table td {
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 10px 12px;
+  font-size: var(--text-sm);
+  text-align: left;
+  color: var(--text-primary);
+  vertical-align: middle;
+}
+
+.dlt-table tbody tr {
+  transition: background var(--transition-fast);
+}
+
+.dlt-table tbody tr:hover {
+  background: var(--bg-muted);
+}
+
+.dlt-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ─── Split layout ────────────────────────────────────────────────────── */
+.dlt-split-2 {
+  display: grid;
+  gap: var(--space-5);
+  grid-template-columns: minmax(320px, 1fr) minmax(380px, 1.2fr);
+}
+
+@media (max-width: 1024px) {
+  .dlt-split-2 {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ─── Section titles inside cards ─────────────────────────────────────── */
+.dlt-section-title {
+  font-size: var(--text-lg);
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0 0 var(--space-4) 0;
+  letter-spacing: -0.015em;
+}

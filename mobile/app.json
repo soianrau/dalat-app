@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "DaLat App",
+    "slug": "dalat-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "dalatapp",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#ffffff",
+    "icon": "./assets/images/slash-icon.jpg",
+    "splash": {
+      "image": "./assets/images/slash-icon-transparent.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": ["expo-router", "expo-location"],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.dalat.mobile"
+    },
+    "android": {
+      "softwareKeyboardLayoutMode": "resize",
+      "package": "com.dalat.mobile",
+      "permissions": ["ACCESS_FINE_LOCATION", "ACCESS_COARSE_LOCATION"]
+    },
+    "extra": {
+      "apiBaseUrl": "https://api.dine.vn"
+    }
+  }
+}

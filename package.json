@@ -1,0 +1,17 @@
+{
+  "name": "dalat-app",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "cd server && npm install && cd ../dashboard && npm install",
+    "dev": "pm2 start ecosystem.config.cjs && pm2 logs",
+    "stop": "pm2 stop all",
+    "restart": "pm2 restart all",
+    "logs": "pm2 logs",
+    "status": "pm2 status",
+    "kill": "pm2 kill",
+    "db:migrate": "cd server && npm run migrate",
+    "db:seed": "cd server && npm run seed",
+    "services:start": "sudo service postgresql start && sudo service redis-server start"
+  }
+}

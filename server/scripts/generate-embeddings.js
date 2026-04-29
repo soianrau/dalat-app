@@ -1,0 +1,1 @@
+console.log('generate-embeddings.js is reserved for pgvector phase.');
